@@ -17,7 +17,7 @@ Product image paths are referenced by product data. Do not rename or move refere
 
 - `webfonts/` contains local Font Awesome font files and subset variants.
 - `css/all.min.css` is the local Font Awesome stylesheet used by the pages.
-- `texts/` contains icon-class and Unicode code-point lists used as source manifests for font-subset work. They are technical input data rather than prose documentation, so they remain in `texts/`.
+- `documentation/assets/font-subset/` contains icon-class and Unicode code-point lists used as source manifests for font-subset work. These are technical text inputs, grouped here because they are not runtime assets or user-facing prose.
 
 ## Logo concepts
 

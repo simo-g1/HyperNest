@@ -70,10 +70,9 @@ HyperNest/
 ├── imgs/             # Hero, product, and brand assets
 ├── webfonts/         # Local Font Awesome fonts
 ├── src/              # Tailwind source
-├── texts/            # Icon and font-subset source lists
 ├── tailwind.config.js
 ├── package.json
-└── documentation/    # Architecture, data, setup, and history
+└── documentation/    # Guides, history, and font-subset source lists
 ```
 
 Start with the [documentation index](documentation/README.md) for file responsibilities, storage keys, and development guidance.
